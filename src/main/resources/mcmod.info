@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "Noise caves for Minecraft 1.7.10. A reimplementation of GregCaves.",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "https://github.com/NTNewHorizons/GergCaves",
+		"updateUrl": "",
+		"authorList": ["THOMASS47"],
+		"credits": "SuperCoder79, unix-supremacist and Tesseract for GregCaves",
+		"logoFile": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": [],
+		"dependencies": [],
+		"dependants": [],
+		"useDependencyInformation": false
+	}]
+}
