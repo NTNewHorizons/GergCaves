@@ -54,5 +54,4 @@ instance.
 
 ## License
 
-[LGPL-3.0-or-later](LICENSE), the same license as GregCaves. Based on GregCaves by SuperCoder79, unix-supremacist and
-Tesseract.
+[LGPL-3.0-or-later](LICENSE), the same license as GregCaves.
